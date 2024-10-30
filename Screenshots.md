@@ -1,5 +1,7 @@
 Main Screen: 
-![mainSmall](https://github.com/user-attachments/assets/fd0d6bc3-7ac5-440a-a783-6a761a4868ed)
+
+![mainLarge](https://github.com/user-attachments/assets/fed11f4d-f711-454c-ae37-9d6e9e216e56)
+
 
 Meal Logging: 
 ![logMealPeanuts](https://github.com/user-attachments/assets/8e8bd628-8897-4424-8c9e-0be7ea24916d)
